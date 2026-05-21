@@ -1,0 +1,8 @@
+import requests
+import aiohttp
+import asyncio
+
+print("="*30)
+print("  မင်္ဂလာပါ! ငါ့ရဲ့ ကိုယ်ပိုင် Tool ကနေ ကြိုဆိုပါတယ်  ")
+print("="*30)
+print("\n[+] လိုအပ်တဲ့ စနစ်တွေ အကုန်လုံး အလုပ်လုပ်နေပါပြီ...")
